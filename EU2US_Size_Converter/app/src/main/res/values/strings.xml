@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name" translatable="false">EU2US Size Converter</string>
+    <string name="ue_message">Introduzca su talla en EU</string>
+    <string name="hint_eu">Talla EU</string>
+    <string name="convertir">CONVERTIR</string>
+    <string name="error_message">Introduzca una talla válida</string>
+    <string name="empty_message">Introduzca una talla EU</string>
+    <string name="talla_us">Su talla en US es %1$.1f.</string>
+</resources>

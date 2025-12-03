@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ue_message">Enter your EU size</string>
+    <string name="hint_eu">EU Size</string>
+    <string name="convertir">CONVERT</string>
+    <string name="error_message">Please enter a valid size</string>
+    <string name="empty_message">Enter an EU size</string>
+    <string name="talla_us">Your US size is %d</string>
+</resources>
