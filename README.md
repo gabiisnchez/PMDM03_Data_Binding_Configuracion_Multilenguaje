@@ -2,16 +2,14 @@
 
 Este repositorio contiene dos proyectos de Android nativo en Java que implementan la misma lógica de conversión de tallas de calzado (EU a US). El propósito es comparar dos enfoques fundamentales en la interacción de la interfaz de usuario: el método tradicional (`findViewById`) y la implementación moderna con **Data Binding**.
 
-Los proyectos están comprimidos en archivos `.rar` para facilitar la gestión del gran volumen de archivos generados por Android Studio.
-
 ---
 
 ## 📂 Contenido del Repositorio
 
-| Archivo `.rar` | Nombre del Proyecto | Enfoque de UI |
+| Carpeta | Nombre del Proyecto | Enfoque de UI |
 | :--- | :--- | :--- |
-| `EU2US_Size_Converter.rar` | **EU2US\_Size\_Converter** | **Tradicional (`findViewById`)** |
-| `EU2US_Size_Converter_Databinding.rar` | **EU2US\_Size\_Converter\_Databinding** | **Moderno (Data Binding)** |
+| `EU2US_Size_Converter` | **EU2US\_Size\_Converter** | **Tradicional (`findViewById`)** |
+| `EU2US_Size_Converter_Databinding` | **EU2US\_Size\_Converter\_Databinding** | **Moderno (Data Binding)** |
 
 ---
 
@@ -27,7 +25,7 @@ Ambas versiones implementan:
 
 ## 🛠️ Diferencias en la Implementación (Java)
 
-| Aspecto | `EU2US_Size_Converter_Traditional` | `EU2US_Size_Converter_DataBinding` |
+| Aspecto | `EU2US_Size_Converter` | `EU2US_Size_Converter_DataBinding` |
 | :--- | :--- | :--- |
 | **Inicialización de UI** | `setContentView(R.layout.activity_main);` | `binding = DataBindingUtil.setContentView(...)` |
 | **Acceso a Vistas** | Múltiples llamadas a `findViewById(R.id.id_vista)` | Acceso directo vía `binding.idVistaCamelCase` |
@@ -41,13 +39,10 @@ Para acceder y ejecutar cualquiera de los proyectos:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/gabiisnchez/PMDM03_Data_Binding_Configuracion_Multilenguaje.git](https://github.com/gabiisnchez/PMDM03_Data_Binding_Configuracion_Multilenguaje.git)
-    ```
-2.  **Descomprimir los Archivos:**
-    Descomprime el archivo `.rar` del proyecto que deseas abrir (ej. `EU2US_Size_Converter_DataBinding.rar`).
-3.  **Abrir en Android Studio:**
-    Abre la carpeta resultante de la descompresión como un proyecto existente en Android Studio.
-4.  **Sincronizar y Ejecutar:**
+    git clone https://github.com/gabiisnchez/PMDM03_Data_Binding_Configuracion_Multilenguaje.git
+2.  **Abrir en Android Studio:**
+    Abre la carpeta como un proyecto existente en Android Studio.
+3.  **Sincronizar y Ejecutar:**
     Espera la sincronización de Gradle y ejecuta el proyecto en tu dispositivo o emulador.
 
 ---
